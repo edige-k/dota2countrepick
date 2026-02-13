@@ -1,0 +1,764 @@
+[
+  {
+    "id": 102,
+    "key": "abaddon",
+    "localized_name": "Abaddon",
+    "normalized_name": "abaddon"
+  },
+  {
+    "id": 73,
+    "key": "alchemist",
+    "localized_name": "Alchemist",
+    "normalized_name": "alchemist"
+  },
+  {
+    "id": 68,
+    "key": "ancient_apparition",
+    "localized_name": "Ancient Apparition",
+    "normalized_name": "ancient apparition"
+  },
+  {
+    "id": 1,
+    "key": "antimage",
+    "localized_name": "Anti-Mage",
+    "normalized_name": "anti mage"
+  },
+  {
+    "id": 113,
+    "key": "arc_warden",
+    "localized_name": "Arc Warden",
+    "normalized_name": "arc warden"
+  },
+  {
+    "id": 2,
+    "key": "axe",
+    "localized_name": "Axe",
+    "normalized_name": "axe"
+  },
+  {
+    "id": 3,
+    "key": "bane",
+    "localized_name": "Bane",
+    "normalized_name": "bane"
+  },
+  {
+    "id": 65,
+    "key": "batrider",
+    "localized_name": "Batrider",
+    "normalized_name": "batrider"
+  },
+  {
+    "id": 38,
+    "key": "beastmaster",
+    "localized_name": "Beastmaster",
+    "normalized_name": "beastmaster"
+  },
+  {
+    "id": 4,
+    "key": "bloodseeker",
+    "localized_name": "Bloodseeker",
+    "normalized_name": "bloodseeker"
+  },
+  {
+    "id": 62,
+    "key": "bounty_hunter",
+    "localized_name": "Bounty Hunter",
+    "normalized_name": "bounty hunter"
+  },
+  {
+    "id": 78,
+    "key": "brewmaster",
+    "localized_name": "Brewmaster",
+    "normalized_name": "brewmaster"
+  },
+  {
+    "id": 99,
+    "key": "bristleback",
+    "localized_name": "Bristleback",
+    "normalized_name": "bristleback"
+  },
+  {
+    "id": 61,
+    "key": "broodmother",
+    "localized_name": "Broodmother",
+    "normalized_name": "broodmother"
+  },
+  {
+    "id": 96,
+    "key": "centaur",
+    "localized_name": "Centaur Warrunner",
+    "normalized_name": "centaur warrunner"
+  },
+  {
+    "id": 81,
+    "key": "chaos_knight",
+    "localized_name": "Chaos Knight",
+    "normalized_name": "chaos knight"
+  },
+  {
+    "id": 66,
+    "key": "chen",
+    "localized_name": "Chen",
+    "normalized_name": "chen"
+  },
+  {
+    "id": 56,
+    "key": "clinkz",
+    "localized_name": "Clinkz",
+    "normalized_name": "clinkz"
+  },
+  {
+    "id": 51,
+    "key": "rattletrap",
+    "localized_name": "Clockwerk",
+    "normalized_name": "clockwerk"
+  },
+  {
+    "id": 5,
+    "key": "crystal_maiden",
+    "localized_name": "Crystal Maiden",
+    "normalized_name": "crystal maiden"
+  },
+  {
+    "id": 55,
+    "key": "dark_seer",
+    "localized_name": "Dark Seer",
+    "normalized_name": "dark seer"
+  },
+  {
+    "id": 119,
+    "key": "dark_willow",
+    "localized_name": "Dark Willow",
+    "normalized_name": "dark willow"
+  },
+  {
+    "id": 135,
+    "key": "dawnbreaker",
+    "localized_name": "Dawnbreaker",
+    "normalized_name": "dawnbreaker"
+  },
+  {
+    "id": 50,
+    "key": "dazzle",
+    "localized_name": "Dazzle",
+    "normalized_name": "dazzle"
+  },
+  {
+    "id": 43,
+    "key": "death_prophet",
+    "localized_name": "Death Prophet",
+    "normalized_name": "death prophet"
+  },
+  {
+    "id": 87,
+    "key": "disruptor",
+    "localized_name": "Disruptor",
+    "normalized_name": "disruptor"
+  },
+  {
+    "id": 69,
+    "key": "doom_bringer",
+    "localized_name": "Doom",
+    "normalized_name": "doom"
+  },
+  {
+    "id": 49,
+    "key": "dragon_knight",
+    "localized_name": "Dragon Knight",
+    "normalized_name": "dragon knight"
+  },
+  {
+    "id": 6,
+    "key": "drow_ranger",
+    "localized_name": "Drow Ranger",
+    "normalized_name": "drow ranger"
+  },
+  {
+    "id": 107,
+    "key": "earth_spirit",
+    "localized_name": "Earth Spirit",
+    "normalized_name": "earth spirit"
+  },
+  {
+    "id": 7,
+    "key": "earthshaker",
+    "localized_name": "Earthshaker",
+    "normalized_name": "earthshaker"
+  },
+  {
+    "id": 103,
+    "key": "elder_titan",
+    "localized_name": "Elder Titan",
+    "normalized_name": "elder titan"
+  },
+  {
+    "id": 106,
+    "key": "ember_spirit",
+    "localized_name": "Ember Spirit",
+    "normalized_name": "ember spirit"
+  },
+  {
+    "id": 58,
+    "key": "enchantress",
+    "localized_name": "Enchantress",
+    "normalized_name": "enchantress"
+  },
+  {
+    "id": 33,
+    "key": "enigma",
+    "localized_name": "Enigma",
+    "normalized_name": "enigma"
+  },
+  {
+    "id": 41,
+    "key": "faceless_void",
+    "localized_name": "Faceless Void",
+    "normalized_name": "faceless void"
+  },
+  {
+    "id": 121,
+    "key": "grimstroke",
+    "localized_name": "Grimstroke",
+    "normalized_name": "grimstroke"
+  },
+  {
+    "id": 72,
+    "key": "gyrocopter",
+    "localized_name": "Gyrocopter",
+    "normalized_name": "gyrocopter"
+  },
+  {
+    "id": 123,
+    "key": "hoodwink",
+    "localized_name": "Hoodwink",
+    "normalized_name": "hoodwink"
+  },
+  {
+    "id": 59,
+    "key": "huskar",
+    "localized_name": "Huskar",
+    "normalized_name": "huskar"
+  },
+  {
+    "id": 74,
+    "key": "invoker",
+    "localized_name": "Invoker",
+    "normalized_name": "invoker"
+  },
+  {
+    "id": 91,
+    "key": "wisp",
+    "localized_name": "Io",
+    "normalized_name": "io"
+  },
+  {
+    "id": 64,
+    "key": "jakiro",
+    "localized_name": "Jakiro",
+    "normalized_name": "jakiro"
+  },
+  {
+    "id": 8,
+    "key": "juggernaut",
+    "localized_name": "Juggernaut",
+    "normalized_name": "juggernaut"
+  },
+  {
+    "id": 90,
+    "key": "keeper_of_the_light",
+    "localized_name": "Keeper of the Light",
+    "normalized_name": "keeper of the light"
+  },
+  {
+    "id": 145,
+    "key": "kez",
+    "localized_name": "Kez",
+    "normalized_name": "kez"
+  },
+  {
+    "id": 23,
+    "key": "kunkka",
+    "localized_name": "Kunkka",
+    "normalized_name": "kunkka"
+  },
+  {
+    "id": 155,
+    "key": "largo",
+    "localized_name": "Largo",
+    "normalized_name": "largo"
+  },
+  {
+    "id": 104,
+    "key": "legion_commander",
+    "localized_name": "Legion Commander",
+    "normalized_name": "legion commander"
+  },
+  {
+    "id": 52,
+    "key": "leshrac",
+    "localized_name": "Leshrac",
+    "normalized_name": "leshrac"
+  },
+  {
+    "id": 31,
+    "key": "lich",
+    "localized_name": "Lich",
+    "normalized_name": "lich"
+  },
+  {
+    "id": 54,
+    "key": "life_stealer",
+    "localized_name": "Lifestealer",
+    "normalized_name": "lifestealer"
+  },
+  {
+    "id": 25,
+    "key": "lina",
+    "localized_name": "Lina",
+    "normalized_name": "lina"
+  },
+  {
+    "id": 26,
+    "key": "lion",
+    "localized_name": "Lion",
+    "normalized_name": "lion"
+  },
+  {
+    "id": 80,
+    "key": "lone_druid",
+    "localized_name": "Lone Druid",
+    "normalized_name": "lone druid"
+  },
+  {
+    "id": 48,
+    "key": "luna",
+    "localized_name": "Luna",
+    "normalized_name": "luna"
+  },
+  {
+    "id": 77,
+    "key": "lycan",
+    "localized_name": "Lycan",
+    "normalized_name": "lycan"
+  },
+  {
+    "id": 97,
+    "key": "magnataur",
+    "localized_name": "Magnus",
+    "normalized_name": "magnus"
+  },
+  {
+    "id": 136,
+    "key": "marci",
+    "localized_name": "Marci",
+    "normalized_name": "marci"
+  },
+  {
+    "id": 129,
+    "key": "mars",
+    "localized_name": "Mars",
+    "normalized_name": "mars"
+  },
+  {
+    "id": 94,
+    "key": "medusa",
+    "localized_name": "Medusa",
+    "normalized_name": "medusa"
+  },
+  {
+    "id": 82,
+    "key": "meepo",
+    "localized_name": "Meepo",
+    "normalized_name": "meepo"
+  },
+  {
+    "id": 9,
+    "key": "mirana",
+    "localized_name": "Mirana",
+    "normalized_name": "mirana"
+  },
+  {
+    "id": 114,
+    "key": "monkey_king",
+    "localized_name": "Monkey King",
+    "normalized_name": "monkey king"
+  },
+  {
+    "id": 10,
+    "key": "morphling",
+    "localized_name": "Morphling",
+    "normalized_name": "morphling"
+  },
+  {
+    "id": 138,
+    "key": "muerta",
+    "localized_name": "Muerta",
+    "normalized_name": "muerta"
+  },
+  {
+    "id": 89,
+    "key": "naga_siren",
+    "localized_name": "Naga Siren",
+    "normalized_name": "naga siren"
+  },
+  {
+    "id": 53,
+    "key": "furion",
+    "localized_name": "Nature's Prophet",
+    "normalized_name": "nature s prophet"
+  },
+  {
+    "id": 36,
+    "key": "necrolyte",
+    "localized_name": "Necrophos",
+    "normalized_name": "necrophos"
+  },
+  {
+    "id": 60,
+    "key": "night_stalker",
+    "localized_name": "Night Stalker",
+    "normalized_name": "night stalker"
+  },
+  {
+    "id": 88,
+    "key": "nyx_assassin",
+    "localized_name": "Nyx Assassin",
+    "normalized_name": "nyx assassin"
+  },
+  {
+    "id": 84,
+    "key": "ogre_magi",
+    "localized_name": "Ogre Magi",
+    "normalized_name": "ogre magi"
+  },
+  {
+    "id": 57,
+    "key": "omniknight",
+    "localized_name": "Omniknight",
+    "normalized_name": "omniknight"
+  },
+  {
+    "id": 111,
+    "key": "oracle",
+    "localized_name": "Oracle",
+    "normalized_name": "oracle"
+  },
+  {
+    "id": 76,
+    "key": "obsidian_destroyer",
+    "localized_name": "Outworld Destroyer",
+    "normalized_name": "outworld destroyer"
+  },
+  {
+    "id": 120,
+    "key": "pangolier",
+    "localized_name": "Pangolier",
+    "normalized_name": "pangolier"
+  },
+  {
+    "id": 44,
+    "key": "phantom_assassin",
+    "localized_name": "Phantom Assassin",
+    "normalized_name": "phantom assassin"
+  },
+  {
+    "id": 12,
+    "key": "phantom_lancer",
+    "localized_name": "Phantom Lancer",
+    "normalized_name": "phantom lancer"
+  },
+  {
+    "id": 110,
+    "key": "phoenix",
+    "localized_name": "Phoenix",
+    "normalized_name": "phoenix"
+  },
+  {
+    "id": 137,
+    "key": "primal_beast",
+    "localized_name": "Primal Beast",
+    "normalized_name": "primal beast"
+  },
+  {
+    "id": 13,
+    "key": "puck",
+    "localized_name": "Puck",
+    "normalized_name": "puck"
+  },
+  {
+    "id": 14,
+    "key": "pudge",
+    "localized_name": "Pudge",
+    "normalized_name": "pudge"
+  },
+  {
+    "id": 45,
+    "key": "pugna",
+    "localized_name": "Pugna",
+    "normalized_name": "pugna"
+  },
+  {
+    "id": 39,
+    "key": "queenofpain",
+    "localized_name": "Queen of Pain",
+    "normalized_name": "queen of pain"
+  },
+  {
+    "id": 15,
+    "key": "razor",
+    "localized_name": "Razor",
+    "normalized_name": "razor"
+  },
+  {
+    "id": 32,
+    "key": "riki",
+    "localized_name": "Riki",
+    "normalized_name": "riki"
+  },
+  {
+    "id": 131,
+    "key": "ringmaster",
+    "localized_name": "Ringmaster",
+    "normalized_name": "ringmaster"
+  },
+  {
+    "id": 86,
+    "key": "rubick",
+    "localized_name": "Rubick",
+    "normalized_name": "rubick"
+  },
+  {
+    "id": 16,
+    "key": "sand_king",
+    "localized_name": "Sand King",
+    "normalized_name": "sand king"
+  },
+  {
+    "id": 79,
+    "key": "shadow_demon",
+    "localized_name": "Shadow Demon",
+    "normalized_name": "shadow demon"
+  },
+  {
+    "id": 11,
+    "key": "nevermore",
+    "localized_name": "Shadow Fiend",
+    "normalized_name": "shadow fiend"
+  },
+  {
+    "id": 27,
+    "key": "shadow_shaman",
+    "localized_name": "Shadow Shaman",
+    "normalized_name": "shadow shaman"
+  },
+  {
+    "id": 75,
+    "key": "silencer",
+    "localized_name": "Silencer",
+    "normalized_name": "silencer"
+  },
+  {
+    "id": 101,
+    "key": "skywrath_mage",
+    "localized_name": "Skywrath Mage",
+    "normalized_name": "skywrath mage"
+  },
+  {
+    "id": 28,
+    "key": "slardar",
+    "localized_name": "Slardar",
+    "normalized_name": "slardar"
+  },
+  {
+    "id": 93,
+    "key": "slark",
+    "localized_name": "Slark",
+    "normalized_name": "slark"
+  },
+  {
+    "id": 128,
+    "key": "snapfire",
+    "localized_name": "Snapfire",
+    "normalized_name": "snapfire"
+  },
+  {
+    "id": 35,
+    "key": "sniper",
+    "localized_name": "Sniper",
+    "normalized_name": "sniper"
+  },
+  {
+    "id": 67,
+    "key": "spectre",
+    "localized_name": "Spectre",
+    "normalized_name": "spectre"
+  },
+  {
+    "id": 71,
+    "key": "spirit_breaker",
+    "localized_name": "Spirit Breaker",
+    "normalized_name": "spirit breaker"
+  },
+  {
+    "id": 17,
+    "key": "storm_spirit",
+    "localized_name": "Storm Spirit",
+    "normalized_name": "storm spirit"
+  },
+  {
+    "id": 18,
+    "key": "sven",
+    "localized_name": "Sven",
+    "normalized_name": "sven"
+  },
+  {
+    "id": 105,
+    "key": "techies",
+    "localized_name": "Techies",
+    "normalized_name": "techies"
+  },
+  {
+    "id": 46,
+    "key": "templar_assassin",
+    "localized_name": "Templar Assassin",
+    "normalized_name": "templar assassin"
+  },
+  {
+    "id": 109,
+    "key": "terrorblade",
+    "localized_name": "Terrorblade",
+    "normalized_name": "terrorblade"
+  },
+  {
+    "id": 29,
+    "key": "tidehunter",
+    "localized_name": "Tidehunter",
+    "normalized_name": "tidehunter"
+  },
+  {
+    "id": 98,
+    "key": "shredder",
+    "localized_name": "Timbersaw",
+    "normalized_name": "timbersaw"
+  },
+  {
+    "id": 34,
+    "key": "tinker",
+    "localized_name": "Tinker",
+    "normalized_name": "tinker"
+  },
+  {
+    "id": 19,
+    "key": "tiny",
+    "localized_name": "Tiny",
+    "normalized_name": "tiny"
+  },
+  {
+    "id": 83,
+    "key": "treant",
+    "localized_name": "Treant Protector",
+    "normalized_name": "treant protector"
+  },
+  {
+    "id": 95,
+    "key": "troll_warlord",
+    "localized_name": "Troll Warlord",
+    "normalized_name": "troll warlord"
+  },
+  {
+    "id": 100,
+    "key": "tusk",
+    "localized_name": "Tusk",
+    "normalized_name": "tusk"
+  },
+  {
+    "id": 108,
+    "key": "abyssal_underlord",
+    "localized_name": "Underlord",
+    "normalized_name": "underlord"
+  },
+  {
+    "id": 85,
+    "key": "undying",
+    "localized_name": "Undying",
+    "normalized_name": "undying"
+  },
+  {
+    "id": 70,
+    "key": "ursa",
+    "localized_name": "Ursa",
+    "normalized_name": "ursa"
+  },
+  {
+    "id": 20,
+    "key": "vengefulspirit",
+    "localized_name": "Vengeful Spirit",
+    "normalized_name": "vengeful spirit"
+  },
+  {
+    "id": 40,
+    "key": "venomancer",
+    "localized_name": "Venomancer",
+    "normalized_name": "venomancer"
+  },
+  {
+    "id": 47,
+    "key": "viper",
+    "localized_name": "Viper",
+    "normalized_name": "viper"
+  },
+  {
+    "id": 92,
+    "key": "visage",
+    "localized_name": "Visage",
+    "normalized_name": "visage"
+  },
+  {
+    "id": 126,
+    "key": "void_spirit",
+    "localized_name": "Void Spirit",
+    "normalized_name": "void spirit"
+  },
+  {
+    "id": 37,
+    "key": "warlock",
+    "localized_name": "Warlock",
+    "normalized_name": "warlock"
+  },
+  {
+    "id": 63,
+    "key": "weaver",
+    "localized_name": "Weaver",
+    "normalized_name": "weaver"
+  },
+  {
+    "id": 21,
+    "key": "windrunner",
+    "localized_name": "Windranger",
+    "normalized_name": "windranger"
+  },
+  {
+    "id": 112,
+    "key": "winter_wyvern",
+    "localized_name": "Winter Wyvern",
+    "normalized_name": "winter wyvern"
+  },
+  {
+    "id": 30,
+    "key": "witch_doctor",
+    "localized_name": "Witch Doctor",
+    "normalized_name": "witch doctor"
+  },
+  {
+    "id": 42,
+    "key": "skeleton_king",
+    "localized_name": "Wraith King",
+    "normalized_name": "wraith king"
+  },
+  {
+    "id": 22,
+    "key": "zuus",
+    "localized_name": "Zeus",
+    "normalized_name": "zeus"
+  }
+]

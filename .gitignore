@@ -4,5 +4,8 @@ __pycache__/
 .venv/
 venv/
 .python-version
-data/heroes.json
+# Build artifacts
+*.out
+*.exe
+*.test
 

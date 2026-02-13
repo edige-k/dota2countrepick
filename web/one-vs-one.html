@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dota Counter Picks - 1v1</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="/one-vs-one.html">1v1</a>
+      <a href="/one-vs-all.html">1vAll</a>
+      <a href="/team-vs-five.html">Team</a>
+    </nav>
+
+    <form id="form">
+      <div class="row">
+        <div>
+          <label>Enemy hero</label>
+          <div class="input-wrap">
+            <input id="heroInput" placeholder="Type localized name, e.g. Storm Spirit">
+          </div>
+        </div>
+        <div>
+          <label>Position</label>
+          <select id="pos">
+            <option value="any">any</option>
+            <option value="pos1">pos1</option>
+            <option value="pos2">pos2</option>
+            <option value="pos3">pos3</option>
+            <option value="pos4">pos4</option>
+            <option value="pos5">pos5</option>
+          </select>
+        </div>
+        <div>
+          <label>Top</label>
+          <input id="top" type="number" min="1" value="10">
+        </div>
+      </div>
+      <button type="submit">Find counter picks</button>
+      <div id="error" class="error"></div>
+    </form>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Hero</th><th>Final</th><th>Avg</th><th>Coverage</th><th>Pos</th><th>Conf</th><th>Games</th>
+        </tr>
+      </thead>
+      <tbody id="resultsBody"></tbody>
+    </table>
+  </div>
+
+  <script src="/common.js"></script>
+  <script src="/one-vs-one.js"></script>
+</body>
+</html>

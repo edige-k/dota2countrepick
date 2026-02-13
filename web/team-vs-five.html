@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dota Counter Picks - Team</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="/one-vs-one.html">1v1</a>
+      <a href="/one-vs-all.html">1vAll</a>
+      <a href="/team-vs-five.html">Team</a>
+    </nav>
+
+    <form id="form">
+      <label>Enemy heroes (up to 5)</label>
+      <div class="row-5">
+        <div class="input-wrap"><input class="enemyInput" placeholder="Hero #1"></div>
+        <div class="input-wrap"><input class="enemyInput" placeholder="Hero #2"></div>
+        <div class="input-wrap"><input class="enemyInput" placeholder="Hero #3"></div>
+        <div class="input-wrap"><input class="enemyInput" placeholder="Hero #4"></div>
+        <div class="input-wrap"><input class="enemyInput" placeholder="Hero #5"></div>
+      </div>
+
+      <div class="row" style="margin-top:10px;">
+        <div></div>
+        <div>
+          <label>Position</label>
+          <select id="pos">
+            <option value="any">any</option>
+            <option value="pos1">pos1</option>
+            <option value="pos2">pos2</option>
+            <option value="pos3">pos3</option>
+            <option value="pos4">pos4</option>
+            <option value="pos5">pos5</option>
+          </select>
+        </div>
+        <div>
+          <label>Top</label>
+          <input id="top" type="number" min="1" value="5">
+        </div>
+      </div>
+      <button type="submit">Find picks vs enemy team</button>
+      <div id="error" class="error"></div>
+    </form>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Hero</th><th>Final</th><th>Avg</th><th>Coverage</th><th>Pos</th><th>Conf</th><th>Games</th>
+        </tr>
+      </thead>
+      <tbody id="resultsBody"></tbody>
+    </table>
+  </div>
+
+  <script src="/common.js"></script>
+  <script src="/team-vs-five.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #10131a;
+  color: #e8edf8;
+}
+
+.container {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+nav {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+nav a {
+  color: #9bc1ff;
+  text-decoration: none;
+}
+
+form {
+  background: #171d28;
+  border: 1px solid #2a3446;
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  margin: 8px 0 4px;
+}
+
+input,
+select,
+button {
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 8px;
+  border: 1px solid #344056;
+  background: #111724;
+  color: #e8edf8;
+  padding: 10px;
+}
+
+button {
+  margin-top: 12px;
+  background: #325ea8;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3a6ec2;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 180px 120px;
+  gap: 10px;
+}
+
+.row-5 {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.autocomplete-list {
+  position: absolute;
+  background: #1a2332;
+  border: 1px solid #35445f;
+  border-radius: 8px;
+  margin-top: 2px;
+  width: 100%;
+  z-index: 10;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.autocomplete-item {
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.autocomplete-item:hover {
+  background: #2a3852;
+}
+
+.input-wrap {
+  position: relative;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #171d28;
+  border: 1px solid #2a3446;
+}
+
+th,
+td {
+  border-bottom: 1px solid #2a3446;
+  padding: 8px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.error {
+  color: #ff8f8f;
+  margin-top: 8px;
+}
