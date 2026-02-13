@@ -1,0 +1,8 @@
+.cache/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.python-version
+data/heroes.json
+
